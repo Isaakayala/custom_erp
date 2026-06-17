@@ -1,0 +1,108 @@
+// ============================================
+// TEMA BLANCO, NEGRO Y GRISES - PARA ESTRUCTURA EXACTA
+// ============================================
+
+// 1. NAVBAR PRINCIPAL - NEGRO
+.o_main_navbar {
+    background-color: #000000 !important;
+}
+
+// 2. TODOS LOS BOTONES DEL MENÚ (Tablero, Clientes, Proveedores, etc.)
+.o_menu_sections {
+    .o-dropdown.dropdown-toggle.dropdown,
+    .o-dropdown-item.dropdown-item.o-navigable.o_nav_entry {
+        color: #ffffff !important;
+        background-color: transparent !important;
+        
+        span, .o-dropdown--text {
+            color: #ffffff !important;
+        }
+        
+        &:hover {
+            background-color: #333333 !important;
+            color: #ffffff !important;
+            
+            span {
+                color: #ffffff !important;
+            }
+        }
+    }
+}
+
+// 3. TEXTO "Clientes", "Proveedores", etc. - SIEMPRE BLANCO
+.o_menu_sections button span[data-section],
+.o_menu_sections [data-section] {
+    color: #ffffff !important;
+    
+    &:hover {
+        color: #ffffff !important;
+    }
+}
+
+// 4. My Company - BLANCO
+.oe_topbar_name {
+    color: #ffffff !important;
+    
+    &:hover {
+        color: #ffffff !important;
+        background-color: transparent !important;
+    }
+}
+
+// 5. BOTONES "Ver Asiento" - NEGRO
+.btn-link {
+    color: #000000 !important;
+    background-color: transparent !important;
+    
+    i {
+        color: #000000 !important;
+    }
+    
+    &:hover {
+        color: #555555 !important;
+        
+        i {
+            color: #555555 !important;
+        }
+    }
+}
+
+// 6. BOTONES PRIMARIOS - NEGRO
+.btn-primary {
+    background-color: #000000 !important;
+    border-color: #000000 !important;
+    
+    &:hover {
+        background-color: #333333 !important;
+        border-color: #333333 !important;
+    }
+}
+
+// 7. ICONO APPS - GRIS
+.oi-apps {
+    color: #999999 !important;
+    
+    &:hover {
+        color: #666666 !important;
+    }
+}
+
+// 8. ICONOS EN NAVBAR - BLANCOS
+.o_main_navbar {
+    .oi, .fa, .fas, .far {
+        color: #ffffff !important;
+    }
+}
+
+// 9. BOTÓN "MÁS" (el de los tres puntitos)
+.o_menu_sections_more button {
+    color: #ffffff !important;
+    
+    .fa-plus {
+        color: #ffffff !important;
+    }
+    
+    &:hover {
+        background-color: #333333 !important;
+    }
+}
